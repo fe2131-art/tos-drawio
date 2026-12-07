@@ -1,0 +1,56 @@
+version: "3.8"
+
+services:
+  drawio-fe2131art:
+    image: jgraph/drawio:32.8.2
+    container_name: drawio-fe2131art
+    restart: unless-stopped
+    # No volumes: draw.io is stateless on the server side. Diagrams
+    # are created in the browser and saved by the user to their
+    # device, browser storage, or a connected cloud drive — the
+    # server itself keeps nothing to persist, so there is no data
+    # folder to mount and nothing to back up from the app itself.
+    # (Cloud integrations such as Google Drive, OneDrive and GitHub
+    # are not configured in this package; they need the user's own
+    # credentials and are left unset, as upstream documents.)
+    # Web UI only (Tomcat listens on 8080 inside the container).
+    # The image also exposes 8443 (HTTPS with a self-signed
+    # certificate), which this package does not publish (the
+    # single-port policy, same as the other apps).
+    ports:
+      - "18114:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image runs as its dedicated non-root
+    # user tomcat (UID 1001, GID 999) by design, and the
+    # entrypoint rewrites PreConfig.js / PostConfig.js inside the
+    # webapp at startup (it needs write access to CATALINA_HOME,
+    # which the tomcat user owns in the image). There is no
+    # upstream -u guidance to follow (unlike Copyparty #29), so
+    # the package leaves the image's own user alone (same
+    # reasoning as Kopia #32 / Yarr #34). With no DRAWIO_* variables
+    # set, the entrypoint writes its defaults and leaves the Tomcat
+    # context path at root '/', so the editor is served at '/'.
+    # No command: override — the image's own entrypoint
+    # (/docker-entrypoint.sh) plus Cmd (catalina.sh run) are
+    # exactly what the package wants.
+    healthcheck:
+      # The image already ships a built-in HEALTHCHECK with this
+      # exact probe; the compose repeats it so the TOS package
+      # states its own liveness check (same pattern as the other
+      # apps). The image ships curl (and xmlstarlet, which the
+      # built-in probe uses to read the context path) — no wget,
+      # python3 or bash-less fallback is needed. --noproxy '*'
+      # mirrors the built-in probe so a proxy env var can never
+      # divert the localhost check. start_period is 60s (the
+      # built-in value); Tomcat/Java takes ~10-30s to serve.
+      test: ["CMD", "curl", "--noproxy", "*", "-fsS", "-o", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18114
+    protocol: http

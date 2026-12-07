@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the draw.io TOS 7 Docker application.
+# File name MUST be: drawio.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io 是为 TerraMaster NAS 打造的开源图表与白板应用。在浏览器中绘制流程图、网络图、UML、平面图等，内置丰富的形状、连接线与模板。基于官方 draw.io Docker 镜像打包（Apache License 2.0）。图表不会保存在服务器上：请保存到您的设备、浏览器存储或已连接的云端硬盘。TOS 数据文件夹中不保存任何内容，因此本应用本身无需备份。本套件未配置云端集成。网页界面为本地网络专用的纯 HTTP。"
+
+[zh-hk]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io 是為 TerraMaster NAS 打造的開源圖表與白板應用。在瀏覽器中繪製流程圖、網絡圖、UML、平面圖等，內置豐富的形狀、連接線與範本。基於官方 draw.io Docker 映像打包（Apache License 2.0）。圖表不會儲存在伺服器上：請儲存到您的裝置、瀏覽器儲存空間或已連接的雲端硬碟。TOS 資料資料夾中不儲存任何內容，因此本應用程式本身無需備份。本套件未配置雲端整合。網頁介面為本地網絡專用的純 HTTP。"
+
+[en-us]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io is an open-source diagramming and whiteboarding app for your TerraMaster NAS. Draw flowcharts, network diagrams, UML, floor plans and more in your browser, with shapes, connectors and templates. Packaged from the official draw.io Docker image (Apache License 2.0). Diagrams are not stored on the server: save them to your device, browser storage or a connected cloud drive. Nothing is kept in the TOS data folder, so there is nothing to back up from the app itself. Cloud integrations are not configured in this package. The web UI is plain HTTP for your local network only."
+
+[ko-kr]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io는 TerraMaster NAS를 위한 오픈소스 다이어그램 및 화이트보드 앱입니다. 브라우저에서 순서도, 네트워크 다이어그램, UML, 평면도 등을 그리고, 도형과 연결선, 템플릿을 사용할 수 있습니다. 공식 draw.io Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 다이어그램은 서버에 저장되지 않습니다. 기기, 브라우저 저장소 또는 연결된 클라우드 드라이브에 저장하세요. TOS 데이터 폴더에는 아무것도 저장되지 않으므로 앱 자체에서 백업할 것은 없습니다. 이 패키지에는 클라우드 통합이 구성되어 있지 않습니다. 웹 UI는 로컬 네트워크 전용 일반 HTTP입니다."
+
+[ja-jp]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io は TerraMaster NAS 向けのオープンソースの作図・ホワイトボードアプリです。ブラウザでフローチャート、ネットワーク図、UML、間取り図などを描け、図形・コネクタ・テンプレートを備えています。公式 draw.io Docker イメージ（Apache License 2.0）を基にパッケージ化しました。図はサーバーには保存されません。お使いのデバイス、ブラウザのストレージ、接続したクラウドドライブに保存してください。TOS データフォルダには何も残らないため、アプリ自体にバックアップするものはありません。クラウド連携はこのパッケージでは設定していません。Web UI はローカルネットワーク専用の平文 HTTP です。"
+
+[de-de]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io ist eine Open-Source-App zum Erstellen von Diagrammen und Whiteboards für Ihr TerraMaster NAS. Zeichnen Sie Flussdiagramme, Netzwerkdiagramme, UML, Grundrisse und mehr in Ihrem Browser — mit Formen, Verbindungslinien und Vorlagen. Paketiert aus dem offiziellen draw.io-Docker-Image (Apache License 2.0). Diagramme werden nicht auf dem Server gespeichert: Speichern Sie sie auf Ihrem Gerät, im Browser-Speicher oder auf einem verbundenen Cloud-Laufwerk. Im TOS-Datenordner wird nichts abgelegt, daher gibt es aus der App selbst nichts zu sichern. Cloud-Integrationen sind in diesem Paket nicht eingerichtet. Die Weboberfläche ist reines HTTP nur für Ihr lokales Netzwerk."
+
+[fr-fr]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io est une application open source de création de diagrammes et de tableaux blancs pour votre NAS TerraMaster. Dessinez des organigrammes, des schémas réseau, des diagrammes UML, des plans et bien plus dans votre navigateur, avec des formes, des connecteurs et des modèles. Package créé à partir de l'image Docker officielle draw.io (Apache License 2.0). Les diagrammes ne sont pas stockés sur le serveur : enregistrez-les sur votre appareil, dans le stockage du navigateur ou sur un lecteur cloud connecté. Rien n'est conservé dans le dossier de données TOS, il n'y a donc rien à sauvegarder depuis l'application elle-même. Les intégrations cloud ne sont pas configurées dans ce package. L'interface web est en HTTP simple, réservée à votre réseau local."
+
+[it-it]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io è un'app open source per diagrammi e lavagne per il tuo NAS TerraMaster. Disegna diagrammi di flusso, schemi di rete, UML, planimetrie e altro nel browser, con forme, connettori e modelli. Pacchetto basato sull'immagine Docker ufficiale di draw.io (Apache License 2.0). I diagrammi non vengono salvati sul server: salvali sul tuo dispositivo, nello spazio di archiviazione del browser o su un'unità cloud collegata. Nella cartella dati TOS non viene conservato nulla, quindi non c'è niente da salvare dall'app stessa. Le integrazioni cloud non sono configurate in questo pacchetto. L'interfaccia web è in semplice HTTP, solo per la rete locale."
+
+[es-es]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io es una app de código abierto para crear diagramas y pizarras en tu NAS TerraMaster. Dibuja diagramas de flujo, esquemas de red, UML, planos y mucho más en tu navegador, con formas, conectores y plantillas. Empaquetado desde la imagen Docker oficial de draw.io (Apache License 2.0). Los diagramas no se guardan en el servidor: guárdalos en tu dispositivo, en el almacenamiento del navegador o en una unidad en la nube conectada. No se conserva nada en la carpeta de datos de TOS, así que no hay nada que respaldar desde la propia app. Las integraciones en la nube no están configuradas en este paquete. La interfaz web es HTTP sin cifrar, solo para tu red local."
+
+[hu-hu]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "A draw.io nyílt forráskódú diagram- és táblakészítő alkalmazás a TerraMaster NAS-hoz. Rajzoljon folyamatábrákat, hálózati diagramokat, UML-t, alaprajzokat és egyebeket a böngészőben, alakzatokkal, összekötőkkel és sablonokkal. A hivatalos draw.io Docker-kép (Apache License 2.0) alapján csomagolva. A diagramok nem a kiszolgálón tárolódnak: mentse őket az eszközére, a böngésző tárhelyére vagy egy csatlakoztatott felhőmeghajtóra. A TOS adatmappában semmi sem marad, így magából az alkalmazásból nincs mit biztonsági menteni. A felhőintegrációk nincsenek beállítva ebben a csomagban. A webes felület sima HTTP, csak a helyi hálózatra."
+
+[pl-pl]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io to aplikacja open source do tworzenia diagramów i tablic dla Twojego NAS TerraMaster. Rysuj schematy blokowe, diagramy sieciowe, UML, plany pomieszczeń i wiele więcej w przeglądarce — z kształtami, łącznikami i szablonami. Opakowane z oficjalnego obrazu Docker draw.io (Apache License 2.0). Diagramy nie są przechowywane na serwerze: zapisuj je na swoim urządzeniu, w pamięci przeglądarki lub na podłączonym dysku w chmurze. W folderze danych TOS nic nie jest przechowywane, więc z samej aplikacji nie ma czego tworzyć kopii zapasowej. Integracje z chmurą nie są skonfigurowane w tym pakiecie. Interfejs webowy to zwykły HTTP, tylko dla sieci lokalnej."
+
+[tr-tr]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io, TerraMaster NAS'ınız için açık kaynaklı bir diyagram ve beyaz tahta uygulamasıdır. Tarayıcınızda akış şemaları, ağ diyagramları, UML, kat planları ve daha fazlasını şekiller, bağlayıcılar ve şablonlarla çizin. Resmi draw.io Docker görüntüsünden (Apache License 2.0) paketlenmiştir. Diyagramlar sunucuda saklanmaz: cihazınıza, tarayıcı depolama alanına veya bağlı bir bulut sürücüsüne kaydedin. TOS veri klasöründe hiçbir şey tutulmaz, bu yüzden uygulamanın kendisinden yedeklenecek bir şey yoktur. Bulut entegrasyonları bu pakette yapılandırılmamıştır. Web arayüzü yalnızca yerel ağınız için düz HTTP'dir."
+
+[ru-ru]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io — приложение с открытым исходным кодом для создания диаграмм и досок для вашего NAS TerraMaster. Рисуйте блок-схемы, сетевые диаграммы, UML, планы помещений и многое другое в браузере — с фигурами, соединителями и шаблонами. Собрано из официального Docker-образа draw.io (Apache License 2.0). Диаграммы не хранятся на сервере: сохраняйте их на своё устройство, в хранилище браузера или на подключённый облачный диск. В папке данных TOS ничего не сохраняется, поэтому из самого приложения нечего резервировать. Облачные интеграции в этом пакете не настроены. Веб-интерфейс — обычный HTTP только для вашей локальной сети."
+
+[pt-pt]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "O draw.io é uma aplicação de código aberto para criar diagramas e quadros brancos para o seu NAS TerraMaster. Desenhe fluxogramas, diagramas de rede, UML, plantas e muito mais no navegador, com formas, conectores e modelos. Empacotado a partir da imagem Docker oficial do draw.io (Apache License 2.0). Os diagramas não são guardados no servidor: guarde-os no seu dispositivo, no armazenamento do navegador ou numa unidade de nuvem ligada. Nada é guardado na pasta de dados do TOS, por isso não há nada para salvaguardar a partir da própria aplicação. As integrações na nuvem não estão configuradas neste pacote. A interface web é HTTP simples, apenas para a sua rede local."
+
+[cs-cz]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io je open-source aplikace pro tvorbu diagramů a tabulí pro váš TerraMaster NAS. Kreslete vývojové diagramy, síťové diagramy, UML, půdorysy a další v prohlížeči — s tvary, spojnicemi a šablonami. Zabalené z oficiálního Docker obrazu draw.io (Apache License 2.0). Diagramy se neukládají na server: ukládejte je do svého zařízení, do úložiště prohlížeče nebo na připojený cloudový disk. Ve složce dat TOS se nic neuchovává, takže ze samotné aplikace není co zálohovat. Cloudové integrace nejsou v tomto balíčku nastaveny. Webové rozhraní je prosté HTTP pouze pro vaši místní síť."
+
+[da-dk]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io er en open source-app til diagrammer og whiteboards til din TerraMaster NAS. Tegn flowcharts, netværksdiagrammer, UML, plantegninger og meget mere i din browser — med figurer, forbindelser og skabeloner. Pakket fra det officielle draw.io Docker-image (Apache License 2.0). Diagrammer gemmes ikke på serveren: Gem dem på din enhed, i browserens lager eller på et tilsluttet clouddrev. Der gemmes intet i TOS-datamappen, så der er intet at sikkerhedskopiere fra selve appen. Cloudintegrationer er ikke konfigureret i denne pakke. Webgrænsefladen er almindelig HTTP kun til dit lokale netværk."
+
+[nl-nl]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io is een opensource-app voor diagrammen en whiteboards voor je TerraMaster NAS. Teken stroomdiagrammen, netwerkdiagrammen, UML, plattegronden en meer in je browser — met vormen, connectoren en sjablonen. Verpakt vanuit de officiële draw.io Docker-image (Apache License 2.0). Diagrammen worden niet op de server opgeslagen: bewaar ze op je apparaat, in de browseropslag of op een verbonden clouddrive. Er wordt niets bewaard in de TOS-gegevensmap, dus er valt vanuit de app zelf niets te back-uppen. Cloudintegraties zijn niet ingesteld in dit pakket. De webinterface is gewone HTTP, alleen voor je lokale netwerk."
+
+[nb-no]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io er en åpen kildekode-app for diagrammer og tavler til din TerraMaster NAS. Tegn flytdiagrammer, nettverksdiagrammer, UML, plantegninger og mer i nettleseren — med figurer, koblinger og maler. Pakket fra det offisielle draw.io Docker-bildet (Apache License 2.0). Diagrammer lagres ikke på serveren: Lagre dem på enheten din, i nettleserlagringen eller på en tilkoblet skydisk. Ingenting beholdes i TOS-datamappen, så det er ingenting å sikkerhetskopiere fra selve appen. Skyintegrasjoner er ikke konfigurert i denne pakken. Nettgrensesnittet er vanlig HTTP kun for ditt lokale nettverk."
+
+[sv-se]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io är en app med öppen källkod för diagram och whiteboards till din TerraMaster NAS. Rita flödesscheman, nätverksdiagram, UML, planritningar och mer i din webbläsare — med former, kopplingar och mallar. Paketerad från den officiella draw.io Docker-avbildningen (Apache License 2.0). Diagram lagras inte på servern: spara dem på din enhet, i webbläsarens lagring eller på en ansluten molnenhet. Ingenting sparas i TOS-datamappen, så det finns inget att säkerhetskopiera från själva appen. Molnintegrationer är inte konfigurerade i det här paketet. Webbgränssnittet är vanlig HTTP endast för ditt lokala nätverk."
+
+[el-gr]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "Το draw.io είναι μια εφαρμογή ανοιχτού κώδικα για διαγράμματα και πίνακες για το TerraMaster NAS σας. Σχεδιάστε διαγράμματα ροής, διαγράμματα δικτύου, UML, κατόψεις και πολλά άλλα στο πρόγραμμα περιήγησης — με σχήματα, συνδέσμους και πρότυπα. Συσκευασμένο από την επίσημη εικόνα Docker του draw.io (Apache License 2.0). Τα διαγράμματα δεν αποθηκεύονται στον διακομιστή: αποθηκεύστε τα στη συσκευή σας, στον αποθηκευτικό χώρο του προγράμματος περιήγησης ή σε συνδεδεμένο δίσκο cloud. Δεν διατηρείται τίποτα στον φάκελο δεδομένων TOS, επομένως δεν υπάρχει τίποτα για δημιουργία αντιγράφων ασφαλείας από την ίδια την εφαρμογή. Οι ενσωματώσεις cloud δεν έχουν ρυθμιστεί σε αυτό το πακέτο. Η διεπαφή ιστού είναι απλό HTTP μόνο για το τοπικό σας δίκτυο."
+
+[ro-ro]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io este o aplicație open-source pentru diagrame și table albe, pentru NAS-ul dvs. TerraMaster. Desenați organigrame, diagrame de rețea, UML, planuri de etaj și multe altele în browser — cu forme, conectori și șabloane. Împachetată din imaginea Docker oficială draw.io (Apache License 2.0). Diagramele nu sunt stocate pe server: salvați-le pe dispozitiv, în spațiul de stocare al browserului sau pe o unitate cloud conectată. Nimic nu este păstrat în dosarul de date TOS, deci nu există nimic de salvat din aplicația însăși. Integrările cloud nu sunt configurate în acest pachet. Interfața web este HTTP simplu, doar pentru rețeaua dvs. locală."
+
+[th-th]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io เป็นแอปโอเพนซอร์สสำหรับสร้างแผนภาพและไวท์บอร์ดสำหรับ TerraMaster NAS ของคุณ วาดผังงาน แผนภาพเครือข่าย UML แบบแปลน และอื่น ๆ ในเบราว์เซอร์ ด้วยรูปทรง ตัวเชื่อมต่อ และเทมเพลต บรรจุจากอิมเมจ Docker ทางการของ draw.io (Apache License 2.0) แผนภาพจะไม่ถูกเก็บไว้บนเซิร์ฟเวอร์ โปรดบันทึกไว้ในอุปกรณ์ พื้นที่จัดเก็บของเบราว์เซอร์ หรือไดรฟ์คลาวด์ที่เชื่อมต่อ ไม่มีสิ่งใดถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS ดังนั้นจึงไม่มีอะไรให้สำรองข้อมูลจากตัวแอปเอง การเชื่อมต่อคลาวด์ไม่ได้ตั้งค่าไว้ในแพ็กเกจนี้ ส่วนติดต่อเว็บเป็น HTTP ธรรมดาสำหรับเครือข่ายท้องถิ่นของคุณเท่านั้น"
+
+[vi-vn]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io là ứng dụng mã nguồn mở để vẽ sơ đồ và bảng trắng cho NAS TerraMaster của bạn. Vẽ lưu đồ, sơ đồ mạng, UML, mặt bằng và nhiều hơn nữa ngay trong trình duyệt, với các hình khối, đường nối và mẫu có sẵn. Được đóng gói từ image Docker chính thức của draw.io (Apache License 2.0). Sơ đồ không được lưu trên máy chủ: hãy lưu chúng vào thiết bị của bạn, bộ nhớ trình duyệt hoặc ổ đĩa đám mây đã kết nối. Không có gì được giữ trong thư mục dữ liệu TOS, vì vậy không có gì để sao lưu từ chính ứng dụng. Các tích hợp đám mây chưa được cấu hình trong gói này. Giao diện web là HTTP thuần túy, chỉ dành cho mạng nội bộ của bạn."
+
+[id-id]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io adalah aplikasi sumber terbuka untuk membuat diagram dan papan tulis bagi NAS TerraMaster Anda. Gambar diagram alir, diagram jaringan, UML, denah lantai, dan banyak lagi di peramban — dengan bentuk, konektor, dan templat. Dikemas dari image Docker resmi draw.io (Apache License 2.0). Diagram tidak disimpan di server: simpan ke perangkat Anda, penyimpanan peramban, atau drive cloud yang terhubung. Tidak ada yang disimpan di folder data TOS, jadi tidak ada yang perlu dicadangkan dari aplikasi itu sendiri. Integrasi cloud tidak dikonfigurasi dalam paket ini. Antarmuka web adalah HTTP biasa, hanya untuk jaringan lokal Anda."
+
+[ar-sa]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io هو تطبيق مفتوح المصدر للرسوم التخطيطية والسبورات البيضاء لجهاز TerraMaster NAS الخاص بك. ارسم المخططات الانسيابية ومخططات الشبكة وUML ومخططات الطوابق والمزيد في متصفحك، باستخدام الأشكال والروابط والقوالب. تم تجميعه من صورة Docker الرسمية لـ draw.io (Apache License 2.0). لا تُحفظ المخططات على الخادم: احفظها على جهازك أو في مساحة تخزين المتصفح أو على محرك سحابي متصل. لا يُحفظ أي شيء في مجلد بيانات TOS، لذا لا يوجد ما يمكن نسخه احتياطيًا من التطبيق نفسه. لم يتم تكوين عمليات تكامل السحابة في هذه الحزمة. واجهة الويب هي HTTP عادي مخصص لشبكتك المحلية فقط."
+
+[he-il]
+name = "draw.io"
+auth = "__PUBLISHER__"
+descript = "draw.io היא אפליקציית קוד פתוח לתרשימים ולוחות לבנים עבור ה־TerraMaster NAS שלך. צייר תרשימי זרימה, תרשימי רשת, UML, תוכניות קומה ועוד בדפדפן — עם צורות, מחברים ותבניות. נארז מתמונת ה־Docker הרשמית של draw.io (Apache License 2.0). תרשימים אינם נשמרים בשרת: שמור אותם במכשיר שלך, באחסון הדפדפן או בכונן ענן מחובר. דבר אינו נשמר בתיקיית הנתונים של TOS, כך שאין מה לגבות מהאפליקציה עצמה. שילובי ענן אינם מוגדרים בחבילה זו. ממשק האינטרנט הוא HTTP רגיל, לרשת המקומית שלך בלבד."
