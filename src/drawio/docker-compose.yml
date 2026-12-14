@@ -4,6 +4,8 @@ services:
   __APP_ID__:
     image: jgraph/drawio:32.8.2
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as tomcat.
+    user: "1001:999"
     restart: unless-stopped
     # No volumes: draw.io is stateless on the server side. Diagrams
     # are created in the browser and saved by the user to their
@@ -21,7 +23,7 @@ services:
       - "18114:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image runs as its dedicated non-root
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image runs as its dedicated non-root
     # user tomcat (UID 1001, GID 999) by design, and the
     # entrypoint rewrites PreConfig.js / PostConfig.js inside the
     # webapp at startup (it needs write access to CATALINA_HOME,
